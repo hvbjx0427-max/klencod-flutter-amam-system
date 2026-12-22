@@ -39,7 +39,7 @@ android {
             signingConfig = signingConfigs.debug
         }
     }
-}
+targetSdk = 36
 
 flutter {
     source = "../.."
