@@ -1,0 +1,13 @@
+{
+  "name": "المحل الذكي",
+  "short_name": "المحل الذكي",
+  "description": "نقطة بيع ومحاسبة تعمل أون لاين وأوف لاين",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./smart-shop-secured.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#121212",
+  "theme_color": "#bb86fc",
+  "icons": []
+}
