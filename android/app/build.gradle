@@ -39,7 +39,7 @@ android {
     defaultConfig {
         applicationId = "com.amam.app"
         minSdk = 24
-        targetSdk = 31
+        targetSdk = 36
         versionCode = flutterVersionCode.toInteger()
         versionName = flutterVersionName
     }
